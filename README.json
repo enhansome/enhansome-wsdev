@@ -628,7 +628,7 @@
                 "id": 14411731,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T00:21:23Z",
+                "last_commit": "2026-12-03T01:20:25Z",
                 "open_issues": 33,
                 "owner": "ghaerr",
                 "repo": "elks",
@@ -666,7 +666,7 @@
                 "open_issues": 6,
                 "owner": "asiekierka",
                 "repo": "ws-cartfriend",
-                "stars": 43,
+                "stars": 44,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:32:03.302Z"
@@ -1308,7 +1308,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:27:43.444Z",
+    "last_updated": "2026-12-03T03:39:34.695Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of WonderSwan development resources.",
